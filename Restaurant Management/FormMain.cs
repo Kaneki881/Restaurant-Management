@@ -19,7 +19,7 @@ namespace Restaurant_Management
 
         private void FormMain_Load(object sender, EventArgs e)
         {
-
+            lblUser.Text = MainClass.USER;
         }
 
         private void panel1_Paint(object sender, PaintEventArgs e)
@@ -68,6 +68,11 @@ namespace Restaurant_Management
         }
 
         private void guna2Button6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblUser_Click(object sender, EventArgs e)
         {
 
         }

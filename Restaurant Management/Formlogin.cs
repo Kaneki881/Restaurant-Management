@@ -49,7 +49,23 @@ namespace Restaurant_Management
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            
+            if (MainClass.IsValidUser(txtUser.Text, txtPass.Text) == false)
+            {
+                guna2MessageDialog1.Show("invalid username or password");
+                return;
+
+            }
+            else{
+
+                this.Hide();
+                FormMain frm = new FormMain();
+                frm.Show();
+            }
+        }
+
+        private void txtPass_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
